@@ -1,0 +1,129 @@
+/*corpo*/
+
+.sucouva {
+   width: 400px;
+   height: 400px;
+   display: flex;
+   margin-left: 20px;
+}
+
+.nsuco {
+    font-size: 40px;
+    text-align: center;
+    margin-bottom: 90px;
+}
+
+
+.principal {
+    border: 10px solid #6aaea3;
+    margin-top: 100px;
+    display: flex;
+    border-radius: 360cm ;
+    background-color: #6aaea3;
+    width: auto 80px;
+} 
+
+.tabpreum {
+    background-color: rgb(17, 128, 17);
+    font-size: 40px;
+    width: 400px;
+    height: 70px;
+    border-radius: 90cm;
+    margin-top: 0px;
+    line-height: -50px;
+    text-align: center;
+}
+
+.tabpredois {
+   background-color: rgb(17, 128, 17);
+    font-size: 40px;
+    width: 400px;
+    height: 70px;
+    border-radius: 90cm;
+    margin-top: 20px;
+    line-height: -50px;
+    text-align: center;
+}
+.tabpretres {
+   background-color: rgb(17, 128, 17);
+    font-size: 40px;
+    width: 400px;
+    height: 70px;
+    border-radius: 90cm;
+    margin-top: 20px;
+    line-height: -50px;
+    text-align: center;
+}
+.tabprequatro {
+  background-color: rgb(17, 128, 17);
+    font-size: 40px;
+    width: 400px;
+    height: 70px;
+    border-radius: 90cm;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    line-height: -50px;
+    text-align: center;
+}
+
+
+.preco {
+    font-size: 60px;
+    text-align: right;
+    margin-left: 140px;
+    margin-right: 170px;
+    margin-top: 90px;
+}
+
+.quantidade {
+    margin-left: 185px;
+    margin-top: 30px;
+    margin-right: 150px;
+    font-size: 30px;
+}
+
+.confirmar {
+    font-size: 35px;
+    margin-top: 30px;
+    margin-left: 90px;
+    background-color: rgb(17, 128, 17);
+    width: 300px;
+    height: 50px;
+    border-radius: 90cm;
+    text-align: center;
+}
+
+.adrmv {
+    margin-left: 80px;
+    margin-right: 50px;
+    font-size: 40px;
+}
+
+
+
+
+/*corpo2*/
+
+.secundario {
+    background-color: grey;
+    margin-top: 50px;
+    border-radius: 360cm;
+    width: 1335px;
+    height: 500px;
+}
+
+.mais {
+    font-size: 400px;
+    margin-left: 570px;
+}
+
+.final {
+    background-color: rgb(17, 128, 17);
+    margin-top: 70px;
+    border-radius: 360cm;
+    width: 500px;
+    height: 100px;
+    font-size: 50px;
+    text-align: center ;
+    margin-left: 400px;
+}
